@@ -1,0 +1,22 @@
+{
+  "upload_file": "submission.csv",
+  "source_file": "submissions/submission_best_dictionary.csv",
+  "sha256": "95ef460d6f3732fd1490679554d942722224bacd3599f5f737cca6deaabb35c2",
+  "bytes": 482192,
+  "rows": 35182,
+  "last_id": 37248,
+  "blank_predictions": 0,
+  "validation_macro_f1": 0.9700150604660084,
+  "winner": {
+    "stage": "dictionary_dp",
+    "validation_macro_f1": 0.970015,
+    "dict_bonus": -12.0,
+    "word_len_bonus": 0.25,
+    "unk_penalty": -8.0,
+    "fallback_run_bonus": 0.5,
+    "max_word_len": 80,
+    "prediction_boundary": "split ws_test.txt on whitespace before decoding; submit only non-whitespace Ids",
+    "extra_fallback": "group unknown Latin/digit runs and attach Thai combining marks to preceding Thai fallback base"
+  },
+  "pre_submit_gate": "python scripts/ws_validate_submission.py --submission submission.csv"
+}
